@@ -26,6 +26,10 @@ export function useCarousel(
   const [isPlaying, setIsPlaying] = useState(play);
   
   const selectItem = useCallback((index: number) => {
+    if (index == currentIndex) {
+      return;
+    }
+
     // console.log("Transition initiated");
     const from = currentIndex;
     setTransitionOrigin(from);
@@ -39,12 +43,9 @@ export function useCarousel(
     }
 
     // Determine the direction of transition based on the hypothetical index change
-    let direction = "unknown";
     if (from > index) {
-      direction = "backward";
       setTransitionDirection("backward");
     } else {
-      direction = "forward";
       setTransitionDirection("forward");
     }
 
