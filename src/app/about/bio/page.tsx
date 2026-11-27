@@ -69,7 +69,7 @@ const disciplineItems = [
 ]
 
 const whyPeopleText = "With their broad accessibility, I love tech and art’s ability to bring diverse perspectives together to create things bigger than ourselves.";
-const whyPassionText = "The cycle of learning, experimenting, and sharing is addictive. The challenge of accurately capturing my latest ideas always keeps me growing."
+const whyPassionText = "I'm addicted to the cycle of learning, experimenting, and sharing. The challenge of accurately capturing my latest ideas always keeps me growing."
 
 export default function Bio() {
 

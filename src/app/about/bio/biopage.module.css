@@ -114,9 +114,9 @@
 
         .passionDecoration {
             position: relative;
+            margin-top: .6rem;
 
-            >p {
-                position: relative;
+            & > p {
                 text-align: center;
                 background-image: linear-gradient(180deg, var(--q-black) 0%, var(--q-orange), var(--q-gray) 100%);
                 background-clip: text;
@@ -137,7 +137,7 @@
             }
         }
 
-        p {
+        > p {
             padding-top: .6rem;
         }
     }
@@ -180,6 +180,10 @@
             }
         }
     }
+
+    .whys .reason p {
+        font-size: 1.2rem;
+    }
 }
 
 @media (min-width: 481px) {
@@ -210,6 +214,51 @@
             display: none;
         }
     }
+
+    .whys {
+        .reason {
+            max-width: var(--max-content-width);
+
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            grid-template-areas: "media title" "media text";
+            column-gap: calc(var(--section-horizontal-spacing) / 2);
+
+            & > h3 {
+                align-self: end;
+                width: min-content;
+            }
+
+            & > p {
+                max-width: calc(var(--max-reading-width) / 1.4)
+            }
+
+            img, .passionDecoration {
+                grid-area: media;
+                margin-top: 0;
+            }
+
+            img {
+                align-self: center;
+                justify-self: center;
+                margin-top: -8%;
+            }
+
+            .passionDecoration {
+                display: grid;
+
+                & > p {
+                    align-self: center;
+                    justify-self: center;
+                }
+            }
+
+            h3 {
+                grid-area: title;
+                text-align: start;
+            }
+        }
+    }
 }
 
 @media (min-width: 769px) {
@@ -229,5 +278,9 @@
                 display: none;
             }
         }
+    }
+
+    .whys .reason .passionDecoration > p {
+        font-size: 2.8rem;
     }
 }
