@@ -17,7 +17,7 @@
   --section-horizontal-spacing: 2rem;
 
   /* Color palette */
-  --black-4: #000000;
+  --black-4: #121212;
   --black-3: #1E1E1E;
   --black-2: #302525;
   --black-1: #403131;
@@ -67,8 +67,8 @@
   --container-on-section-color: var(--light-2);
   --full-bleed-background-color: var(--black-2);
 
-  --navbar-background-color: var(--page-background-color);
-  --footer-background-color: var(--section-background-color);
+  --navbar-background-color: var(--light-2);
+  --footer-background-color: var(--light-3);
 
   --emphasis-color: var(--accent-2);
   --emphasis-hover-color: var(--accent-1);
@@ -89,6 +89,8 @@
 
   --subtle-text-color: var(--mid-2);
   --subtle-text-hover-color: var(--mid-1);
+
+  --dimmed-brightness: 1;
 
   --default-box-shadow: 0 4px 4px rgba(0, 0, 0, 0.5);
   --default-top-box-shadow: 0 0 12px rgba(0, 0, 0, 0.25);
@@ -113,8 +115,12 @@
     --light-1: var(--black-3);
     --light-0: var(--black-4);
 
-    --full-bleed-background-color: var(--black-3);
-    --navbar-background-color: var(--section-background-color);
+    --page-background-color: var(--black-3);
+    --full-bleed-background-color: var(--black-4);
+    --navbar-background-color: var(--black-3);
+    --footer-background-color: var(--black-4);
+
+    --dimmed-brightness: 0.80;
   }
 }
 
@@ -269,6 +275,10 @@ button.invisible {
   padding: 0;
   margin: 0;
   cursor: pointer
+}
+
+img.dimmable {
+  filter: brightness(var(--dimmed-brightness));
 }
 
 @media (min-width: 321px) {

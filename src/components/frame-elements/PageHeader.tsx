@@ -21,7 +21,7 @@ export default function PageHeader(
       <header className={styles.header}>
         <div className={styles.primary}>
           <div className={styles.heroContainer}>
-            <Image src={img} alt={imgAlt}/>
+            <Image src={img} alt={imgAlt} className={'dimmable'}/>
           </div>
           <ScrollingText text={backgroundText} containerClassName={styles.repeatedTextContainer}
                          textClassName={styles.repeatedText}/>

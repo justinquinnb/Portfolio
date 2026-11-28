@@ -175,7 +175,7 @@ export default function Bio() {
             </ul>
           </section>
           <section className={styles.principles}>
-            <Image src={devDogsMeeting} alt={"Justin and team leading a DevDogs club meeting in a full auditorium\""}/>
+            <Image className={'dimmable'} src={devDogsMeeting} alt={"Justin and team leading a DevDogs club meeting in a full auditorium\""}/>
             <div className={styles.overlayContent}>
               <h2>My <b>Principles</b></h2>
               <ul className={styles.principleCards}>
