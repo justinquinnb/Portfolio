@@ -17,14 +17,39 @@
   --section-horizontal-spacing: 2rem;
 
   /* Color palette */
-  --q-black: #1E1E1E;
-  --q-dark-gray: #302525;
-  --q-gray: #8B6E6E;
-  --q-light-gray: #F1DAD4;
-  --q-mid-white: #FFE4DD;
-  --q-white: #FFF3F0;
-  --q-orange: #F1432F;
-  --q-light-orange: #FF4F38;
+  --black-3: #1E1E1E;
+  --black-2: #302525;
+  --black-1: #403131;
+
+  --gray-3: #6E5757;
+  --gray-2: #8B6E6E;
+  --gray-1: #BA9393;
+
+  --white-3: #F1DAD4;
+  --white-2: #FFE4DD;
+  --white-1: #FFF3F0;
+
+  --orange-3: #D03321;
+  --orange-2: #F1432F;
+  --orange-1: #FF4F38;
+
+  /* Theme */
+  --dark-3: var(--black-3);
+  --dark-2: var(--black-2);
+  --dark-1: var(--black-1);
+
+  --mid-3: var(--gray-3);
+  --mid-2: var(--gray-2);
+  --mid-1: var(--gray-1);
+
+  --light-3: var(--white-3);
+  --light-2: var(--white-2);
+  --light-1: var(--white-1);
+
+  --accent-3: var(--orange-3);
+  --accent-2: var(--orange-2);
+  --accent-1: var(--orange-1);
+
   --box-shadow: 0 4px 4px rgba(var(--shadow-color), 0.25);
 
   /* Transition */
@@ -32,27 +57,45 @@
   --carousel-transition-speed: 600ms;
 
   /* Theme */
-  --page-background-color: var(--q-mid-white);
-  --full-bleed-background-color: var(--q-dark-gray);
-  --primary-background-color: var(--q-mid-white);
-  --section-background-color: var(--q-light-gray);
-  --container-on-section-color: var(--q-mid-white);
-  --text-on-full-bleed-color: var(--q-mid-white);
-  --secondary-text-on-full-bleed-color: var(--q-light-gray);
-  --emphasis-color: var(--q-orange);
-  --emphasis-hover-color: var(--q-light-orange);
-  --action-color: var(--q-orange);
-  --text-on-action-color: var(--q-mid-white);
-  --primary-text-color: var(--q-black);
-  --large-text-color: var(--q-dark-gray);
-  --brand-text-color: var(--q-dark-gray);
-  --shadow-color: var(--q-black);
-  --light-link-hover-color: var(--q-white);
-  --dark-link-hover-color: var(--q-gray);
-  --accent-text-color: var(--q-gray);
+  --page-background-color: var(--light-2);
+  --full-bleed-background-color: var(--black-2);
+  --primary-background-color: var(--light-2);
+  --section-background-color: var(--light-3);
+  --container-on-section-color: var(--light-2);
+  --text-on-full-bleed-color: var(--white-2);
+  --secondary-text-on-full-bleed-color: var(--white-3);
+  --emphasis-color: var(--accent-2);
+  --emphasis-hover-color: var(--accent-1);
+  --action-color: var(--accent-2);
+  --text-on-action-color: var(--light-2);
+  --primary-text-color: var(--dark-3);
+  --large-text-color: var(--dark-2);
+  --brand-text-color: var(--dark-2);
+  --shadow-color: var(--dark-3);
+  --light-link-hover-color: var(--light-1);
+  --dark-link-hover-color: var(--mid-2);
+  --accent-text-color: var(--mid-2);
 
   --default-box-shadow: 0 4px 4px rgba(0, 0, 0, 0.5);
   --default-top-box-shadow: 0 0 12px rgba(0, 0, 0, 0.25);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --dark-3: var(--white-1);
+    --dark-2: var(--white-2);
+    --dark-1: var(--white-3);
+
+    --mid-3: var(--gray-1);
+    --mid-2: var(--gray-2);
+    --mid-1: var(--gray-3);
+
+    --light-3: var(--black-1);
+    --light-2: var(--black-2);
+    --light-1: var(--black-3);
+
+    --full-bleed-background-color: var(--black-3);
+  }
 }
 
 * {
