@@ -70,6 +70,7 @@
     & > p {
         margin: 0 var(--section-horizontal-spacing);
         text-align: center;
+        color: var(--subtle-text-color);
     }
 }
 
