@@ -6,10 +6,10 @@ import darkIcon from "@public/branding/jq-icon-dark.svg";
 import heroImage from "@public/images/heroes/devdogs-meeting.png";
 import styles from "./homepage.module.css";
 import meImage from "@public/images/me.png";
-import softwareDisplay from "@public/images/features/display/software.png";
-import graphicsDisplay from "@public/images/features/display/graphics.png";
-import photographyDisplay from "@public/images/features/display/photography.png";
-import musicDisplay from "@public/images/features/display/music.png";
+import softwareDisplay from "@public/images/features/software.png";
+import graphicsDisplay from "@public/images/features/graphics.png";
+import photographyDisplay from "@public/images/features/photography.png";
+import musicDisplay from "@public/images/features/music.png";
 import Link from "next/link";
 import ColToSplitCarousel from "../components/carousel/ColToSplitCarousel";
 import {CarouselItem} from "@/components/carousel/fragments/carousel-item";
@@ -169,7 +169,7 @@ export default function Home() {
             <div className={styles.introDecor}>
               <Image src={meImage} alt={"A stylized photo of Justin"} className={styles.horizImg}/>
               <div className={styles.introDecorText}>
-                <h2>I seek <span className={"emphasis"}>impact</span>...</h2>
+                <h2>I seek <b>impact</b>...</h2>
                 <Image src={meImage} className={styles.vertImg} alt={"A stylized photo of Justin"}/>
                 <p className={"display-text"}>{displayText}</p>
                 <Link className={"link-button"} href={"/about/bio"}>More About Me</Link>
@@ -180,7 +180,7 @@ export default function Home() {
           <section className={styles.disciplines}>
             <ColToSplitCarousel items={briefItems} expandedItems={expandedItems} staticContent={
               <div className={styles.staticCarouselContent}>
-                <h2>...and <span className={"emphasis"}>create a lot</span> of stuff.</h2>
+                <h2>...and <b>create a lot</b> of stuff.</h2>
                 <p className={"display-text"}>Software, graphics, music, and more: you name it, I've probably done in it. Here, you'll see some of my favorite mediums right now.</p>
               </div>
             } />
@@ -189,7 +189,7 @@ export default function Home() {
           {/*  */}
           {/*</section>*/}
           <section className={styles.contact}>
-            <h2>Interested? <span style={{fontWeight: "400"}}>Let's <Link href={"/contact"} className={"emphasis"}>get in touch</Link>.</span></h2>
+            <h2>Interested? <span style={{fontWeight: "400"}}>Let's <b><Link href={"/contact"}>get in touch</Link>.</b></span></h2>
           </section>
         </main>
       </>
