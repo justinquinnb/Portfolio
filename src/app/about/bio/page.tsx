@@ -14,6 +14,8 @@ import softwareTeam from "@public/images/features/softwareTeam.png";
 import Link from "next/link";
 import ColToListCarousel from "@/components/carousel/ColToListCarousel";
 import ScrollingText from "@/components/ScrollingText";
+import devDogsMeeting from "@public/images/heroes/devdogs-meeting.png";
+import Socials from "@/components/Socials";
 
 export const metadata: Metadata = {
   title: 'Bio | JQB Portfolio'
@@ -94,6 +96,21 @@ export default function Bio() {
       }
   ))
 
+  const principlesInfo: {icon: string, title: string}[]= [
+    {
+      icon: "alt_route",
+      title: "Challenge the Norm"
+    },
+    {
+      icon: "shield_with_heart",
+      title: "Build with Integrity"
+    },
+    {
+      icon: "mood_heart",
+      title: "Better the World"
+    }
+  ]
+
   return (
       <>
         <PageHeader img={heroImage}
@@ -111,8 +128,11 @@ export default function Bio() {
               </div>
               <Image src={meImage} alt={"A stylized photo of Justin"} className={styles.horizImg}/>
             </div>
-            <p className={"display-text"}>{aboutText}</p>
-            <p className={"signature"} style={{fontSize: "2.4rem"}}>Justin Quinn</p>
+            <div className={styles.vertContent}>
+              <p className={"display-text"}>{aboutText}</p>
+              <p className={"signature"} style={{fontSize: "2.4rem"}}>Justin Quinn</p>
+            </div>
+            <p><i>Looking to hire? View my resume <Link href={"/about/resume"}>here</Link>.</i></p>
           </section>
           <section className={styles.disciplines}>
             <ColToListCarousel items={completeItems} staticContent={(
@@ -121,8 +141,8 @@ export default function Bio() {
           </section>
           <section className={styles.whys}>
             <h2>My <b>Whys</b></h2>
-            <div className={styles.reasons}>
-              <div className={styles.reason}>
+            <ul className={styles.reasons}>
+              <li className={styles.reason}>
                 <div className={styles.leftPane}>
                   <Image src={softwareTeam}
                          alt={"Justin and six of his DevDogs teammates smiling for a group photo"}/>
@@ -133,8 +153,8 @@ export default function Bio() {
                          alt={"Justin and six of his DevDogs teammates smiling for a group photo"}/>
                   <p>{whyPeopleText}</p>
                 </div>
-              </div>
-              <div className={styles.reason}>
+              </li>
+              <li className={styles.reason}>
                 <div className={`${styles.passionDecoration} ${styles.leftPane}`}>
                   <p><i>Learn<br/>Try<br/>Share</i></p>
                   <ScrollingText text={"Learn, Try, Share."}
@@ -151,8 +171,28 @@ export default function Bio() {
                   </div>
                   <p>{whyPassionText}</p>
                 </div>
-              </div>
+              </li>
+            </ul>
+          </section>
+          <section className={styles.principles}>
+            <Image src={devDogsMeeting} alt={"Justin and team leading a DevDogs club meeting in a full auditorium\""}/>
+            <div className={styles.overlayContent}>
+              <h2>My <b>Principles</b></h2>
+              <ul className={styles.principleCards}>
+                {
+                  principlesInfo.map((info, index) => (
+                      <li className={styles.principleCard} key={index}>
+                        <span className={`material-symbols-sharp ${styles.principleIcon}`}>{info.icon}</span>
+                        <h3>{info.title}</h3>
+                      </li>
+                  ))
+                }
+              </ul>
             </div>
+          </section>
+          <section className={styles.socials}>
+            <h2>Let's <span style={{fontWeight: "400"}}><b>Stay Connected</b>.</span></h2>
+            <Socials className={styles.socialIcons} iconClassName={styles.socialIcon}/>
           </section>
         </main>
       </>

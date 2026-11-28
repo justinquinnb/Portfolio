@@ -56,8 +56,20 @@
         }
     }
 
-    &>p {
+    .vertContent {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        gap: 1rem;
+
         margin: 0 var(--section-horizontal-spacing);
+    }
+
+    & > p {
+        margin: 0 var(--section-horizontal-spacing);
+        text-align: center;
     }
 }
 
@@ -105,6 +117,7 @@
         justify-content: center;
         align-items: center;
         gap: 1rem;
+        list-style: none;
 
         .reason {
             width: 100%;
@@ -153,6 +166,97 @@
 
             .rightPane p {
                 margin-top: .6rem;
+            }
+        }
+    }
+}
+
+.principles {
+    background-color: var(--q-black);
+    position: relative;
+    padding: var(--section-vertical-spacing) var(--section-horizontal-spacing);
+
+    img {
+        position: absolute;
+        inset: 0;
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+
+        mask-image: linear-gradient(to top, black 0, transparent 100%);
+        filter: blur(0.5)
+    }
+
+    .overlayContent {
+        position: relative;
+
+        h2 {
+            text-align: center;
+            color: var(--text-on-full-bleed-color);
+        }
+
+        .principleCards {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 1rem;
+            margin-top: 1rem;
+            list-style: none;
+
+            .principleCard {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                gap: 1rem;
+                width: 8rem;
+                padding: 1rem;
+
+                background-color: rgb(from var(--q-black) r g b / 90%);
+
+                .principleIcon {
+                    color: var(--text-on-full-bleed-color);
+                    font-size: 3.6rem;
+                    font-weight: 600;
+                    user-select: none;
+                }
+
+                h3 {
+                    color: var(--text-on-full-bleed-color);
+                    font-size: 1.2rem;
+                    font-weight: 500;
+                    text-align: center;
+                }
+            }
+        }
+    }
+}
+
+.socials {
+    margin: var(--section-vertical-spacing) var(--section-horizontal-spacing) calc(2*var(--section-vertical-spacing)) var(--section-horizontal-spacing);
+
+    h2 {
+        width: 100%;
+        text-align: center;
+        margin-bottom: var(--section-vertical-spacing);
+    }
+
+    .socialIcons {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
+
+        .socialIcon {
+            font-size: 1.6rem;
+            color: var(--primary-text-color);
+            transition: color var(--default-transition);
+
+            &:hover {
+                color: var(--dark-link-hover-color);
             }
         }
     }
@@ -225,7 +329,7 @@
             }
         }
 
-        & > p {
+        .vertContent {
             display: none;
         }
     }
@@ -244,7 +348,7 @@
                     display: flex;
                     align-items: center;
                     justify-content: center;
-                    flex: 0 0 25%;
+                    flex: 0 0 28%;
                     margin-top: 0;
 
                     & > p {
@@ -270,6 +374,10 @@
                 }
             }
         }
+    }
+
+    .principles .overlayContent .principleCards .principleCard .principleIcon {
+        font-size: 4.6rem;
     }
 }
 
@@ -297,6 +405,33 @@
 
         .reason .passionDecoration > p {
             font-size: 2.8rem;
+        }
+    }
+
+    .principles .overlayContent {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: nowrap;
+        align-items: center;
+        justify-content: center;
+
+        .principleCards {
+            justify-content: space-between;
+
+            .principleCard {
+                padding: 1.4rem;
+                width: 13rem;
+                height: 18rem;
+
+                .principleIcon {
+                    font-size: 4.6rem;
+                }
+
+                h3 {
+                    width: 80%;
+                    font-size: 1.4rem;
+                }
+            }
         }
     }
 }
