@@ -3,7 +3,7 @@ import {FontAwesomeIcon} from "@fortawesome/react-fontawesome";
 import {faGithub, faInstagram, faLinkedin, faThreads} from "@fortawesome/free-brands-svg-icons";
 import styles from "./socials.module.css";
 
-export default function Socials({className}: {className?: string}) {
+export default function Socials({className, iconClassName}: {className?: string; iconClassName?: string}) {
   const socials = [
     { icon: faGithub, url: "https://github.com/justinquinnb", label: "GitHub" },
     { icon: faInstagram, url: "https://www.instagram.com/justinquinnb/", label: "Instagram" },
@@ -16,7 +16,7 @@ export default function Socials({className}: {className?: string}) {
         {socials.map((social) => (
             <li key={social.label}>
               <Link href={social.url} target={"_blank"} rel={"noopener noreferrer"} aria-label={social.label}>
-                <FontAwesomeIcon icon={social.icon} className={styles.faIcon} />
+                <FontAwesomeIcon icon={social.icon} className={`${styles.faIcon} ${iconClassName}`} />
               </Link>
             </li>
         ))}

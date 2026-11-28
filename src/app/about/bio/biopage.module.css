@@ -56,8 +56,20 @@
         }
     }
 
-    &>p {
+    .vertContent {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        gap: 1rem;
+
         margin: 0 var(--section-horizontal-spacing);
+    }
+
+    & > p {
+        margin: 0 var(--section-horizontal-spacing);
+        text-align: center;
     }
 }
 
@@ -204,7 +216,7 @@
 
                 background-color: rgb(from var(--q-black) r g b / 90%);
 
-                .icon {
+                .principleIcon {
                     color: var(--text-on-full-bleed-color);
                     font-size: 3.6rem;
                     font-weight: 600;
@@ -217,6 +229,34 @@
                     font-weight: 500;
                     text-align: center;
                 }
+            }
+        }
+    }
+}
+
+.socials {
+    margin: var(--section-vertical-spacing) var(--section-horizontal-spacing) calc(2*var(--section-vertical-spacing)) var(--section-horizontal-spacing);
+
+    h2 {
+        width: 100%;
+        text-align: center;
+        margin-bottom: var(--section-vertical-spacing);
+    }
+
+    .socialIcons {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
+
+        .socialIcon {
+            font-size: 1.6rem;
+            color: var(--primary-text-color);
+            transition: color var(--default-transition);
+
+            &:hover {
+                color: var(--dark-link-hover-color);
             }
         }
     }
@@ -289,7 +329,7 @@
             }
         }
 
-        & > p {
+        .vertContent {
             display: none;
         }
     }
@@ -308,7 +348,7 @@
                     display: flex;
                     align-items: center;
                     justify-content: center;
-                    flex: 0 0 25%;
+                    flex: 0 0 28%;
                     margin-top: 0;
 
                     & > p {
@@ -336,7 +376,7 @@
         }
     }
 
-    .principles .overlayContent .principleCards .principleCard .icon {
+    .principles .overlayContent .principleCards .principleCard .principleIcon {
         font-size: 4.6rem;
     }
 }
@@ -380,10 +420,10 @@
 
             .principleCard {
                 padding: 1.4rem;
-                width: 14rem;
+                width: 13rem;
                 height: 18rem;
 
-                .icon {
+                .principleIcon {
                     font-size: 4.6rem;
                 }
 

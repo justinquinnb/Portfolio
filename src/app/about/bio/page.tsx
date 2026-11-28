@@ -15,6 +15,7 @@ import Link from "next/link";
 import ColToListCarousel from "@/components/carousel/ColToListCarousel";
 import ScrollingText from "@/components/ScrollingText";
 import devDogsMeeting from "@public/images/heroes/devdogs-meeting.png";
+import Socials from "@/components/Socials";
 
 export const metadata: Metadata = {
   title: 'Bio | JQB Portfolio'
@@ -127,8 +128,11 @@ export default function Bio() {
               </div>
               <Image src={meImage} alt={"A stylized photo of Justin"} className={styles.horizImg}/>
             </div>
-            <p className={"display-text"}>{aboutText}</p>
-            <p className={"signature"} style={{fontSize: "2.4rem"}}>Justin Quinn</p>
+            <div className={styles.vertContent}>
+              <p className={"display-text"}>{aboutText}</p>
+              <p className={"signature"} style={{fontSize: "2.4rem"}}>Justin Quinn</p>
+            </div>
+            <p><i>Looking to hire? View my resume <Link href={"/about/resume"}>here</Link>.</i></p>
           </section>
           <section className={styles.disciplines}>
             <ColToListCarousel items={completeItems} staticContent={(
@@ -178,13 +182,17 @@ export default function Bio() {
                 {
                   principlesInfo.map((info, index) => (
                       <li className={styles.principleCard} key={index}>
-                        <span className={`material-symbols-sharp ${styles.icon}`}>{info.icon}</span>
+                        <span className={`material-symbols-sharp ${styles.principleIcon}`}>{info.icon}</span>
                         <h3>{info.title}</h3>
                       </li>
                   ))
                 }
               </ul>
             </div>
+          </section>
+          <section className={styles.socials}>
+            <h2>Let's <span style={{fontWeight: "400"}}><b>Stay Connected</b>.</span></h2>
+            <Socials className={styles.socialIcons} iconClassName={styles.socialIcon}/>
           </section>
         </main>
       </>
