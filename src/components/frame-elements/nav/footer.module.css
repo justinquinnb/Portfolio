@@ -1,5 +1,5 @@
 .footer {
-    background: var(--section-background-color);
+    background: var(--footer-background-color);
     width: 100%;
     padding: var(--section-vertical-spacing) var(--section-horizontal-spacing) 6.45rem var(--section-horizontal-spacing); /* To account for radial nav menu button */
     display: flex;
@@ -23,21 +23,16 @@
 
         ul {
             list-style: none;
-            color: var(--primary-text-color);
 
             li {
                 margin: 1rem 0;
-
-                a:hover {
-                    color: var(--dark-link-hover-color);
-                }
             }
         }
     }
 
     & > p {
         margin-top: 1rem;
-        color: var(--accent-text-color);
+        color: var(--subtle-text-color);
         justify-self: center;
         text-align: center;
     }
@@ -95,7 +90,7 @@
             display: inline;
 
             padding: 1rem;
-            color: var(--accent-text-color);
+            color: var(--subtle-text-color);
             font-size: 1.8rem;
             font-weight: 800;
         }

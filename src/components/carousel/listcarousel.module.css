@@ -30,7 +30,7 @@
                 width: min-content;
 
                 .bullet {
-                    color: var(--text-on-full-bleed-color);
+                    color: var(--text-on-static-dark-color);
                     opacity: 0.4;
                     width: 0.5rem;
                     height: 0.5rem;
@@ -42,9 +42,13 @@
                 button {
                     font-size: 2rem;
                     font-weight: 600;
-                    color: var(--text-on-full-bleed-color);
+                    color: var(--text-on-static-dark-color);
                     transition: color var(--default-transition);
                     padding: 0;
+
+                    &:hover {
+                        color: var(--text-on-static-dark-hover-color);
+                    }
                 }
 
                 &.active {
@@ -61,7 +65,7 @@
                 &:hover:not(.active) {
                     .bullet {
                         opacity: 1;
-                        color: var(--light-link-hover-color);
+                        color: var(--text-on-static-dark-hover-color);
                     }
                 }
             }

@@ -59,7 +59,7 @@
     aspect-ratio: 1;
     scale: 0.15;
 
-    background-color: var(--section-background-color);
+    background-color: var(--navbar-background-color);
     border-radius: 50%;
     box-shadow: var(--default-top-box-shadow);
     transition:
@@ -115,12 +115,12 @@
     .navItemIcon {
         font-size: 3rem;
         font-weight: 600;
-        color: var(--large-text-color);
+        color: var(--large-text-on-light-color);
     }
 }
 
 .categories .navItemIcon, .close .navItemIcon {
-    color: var(--accent-text-color);
+    color: var(--subtle-text-color);
 }
 
 .navItem.selected:not(.categories) {

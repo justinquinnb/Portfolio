@@ -4,7 +4,7 @@
     min-height: 18rem;
 
     h1, h2, p, a {
-        color: var(--text-on-full-bleed-color);
+        color: var(--text-on-static-dark-color);
     }
 
     h2 {

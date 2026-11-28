@@ -7,9 +7,10 @@
         font-size: var(--min-touch-target-size);
         filter: drop-shadow(var(--default-box-shadow));
         transition: color var(--default-transition);
+        color: var(--text-on-static-dark-color);
 
         &:hover {
-            color: var(--light-link-hover-color);
+            color: var(--text-on-static-dark-hover-color);
         }
     }
 }
