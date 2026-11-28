@@ -14,6 +14,7 @@ import softwareTeam from "@public/images/features/softwareTeam.png";
 import Link from "next/link";
 import ColToListCarousel from "@/components/carousel/ColToListCarousel";
 import ScrollingText from "@/components/ScrollingText";
+import devDogsMeeting from "@public/images/heroes/devdogs-meeting.png";
 
 export const metadata: Metadata = {
   title: 'Bio | JQB Portfolio'
@@ -94,6 +95,21 @@ export default function Bio() {
       }
   ))
 
+  const principlesInfo: {icon: string, title: string}[]= [
+    {
+      icon: "alt_route",
+      title: "Challenge the Norm"
+    },
+    {
+      icon: "shield_with_heart",
+      title: "Build with Integrity"
+    },
+    {
+      icon: "mood_heart",
+      title: "Better the World"
+    }
+  ]
+
   return (
       <>
         <PageHeader img={heroImage}
@@ -151,6 +167,22 @@ export default function Bio() {
                   </div>
                   <p>{whyPassionText}</p>
                 </div>
+              </div>
+            </div>
+          </section>
+          <section className={styles.principles}>
+            <Image src={devDogsMeeting} alt={"Justin and team leading a DevDogs club meeting in a full auditorium\""}/>
+            <div className={styles.overlayContent}>
+              <h2>My <b>Principles</b></h2>
+              <div className={styles.principleCards}>
+                {
+                  principlesInfo.map((info, index) => (
+                      <div className={styles.principleCard} key={index}>
+                        <span className={`material-symbols-sharp ${styles.icon}`}>{info.icon}</span>
+                        <h3>{info.title}</h3>
+                      </div>
+                  ))
+                }
               </div>
             </div>
           </section>

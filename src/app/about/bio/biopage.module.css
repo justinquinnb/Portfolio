@@ -158,6 +158,67 @@
     }
 }
 
+.principles {
+    background-color: var(--q-black);
+    position: relative;
+    padding: var(--section-vertical-spacing) var(--section-horizontal-spacing);
+
+    img {
+        position: absolute;
+        inset: 0;
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+
+        mask-image: linear-gradient(to top, black 0, transparent 100%);
+        filter: blur(0.5)
+    }
+
+    .overlayContent {
+        position: relative;
+
+        h2 {
+            text-align: center;
+            color: var(--text-on-full-bleed-color);
+        }
+
+        .principleCards {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 1rem;
+            margin-top: 1rem;
+
+            .principleCard {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                gap: 1rem;
+                width: 8rem;
+                padding: 1rem;
+
+                background-color: rgb(from var(--q-black) r g b / 90%);
+
+                .icon {
+                    color: var(--text-on-full-bleed-color);
+                    font-size: 3.6rem;
+                    font-weight: 600;
+                }
+
+                h3 {
+                    color: var(--text-on-full-bleed-color);
+                    font-size: 1.2rem;
+                    font-weight: 500;
+                    text-align: center;
+                }
+            }
+        }
+    }
+}
+
 @media (min-width: 321px) {
     .intro {
         .introDecor {
@@ -271,6 +332,10 @@
             }
         }
     }
+
+    .principles .overlayContent .principleCards .principleCard .icon {
+        font-size: 4.6rem;
+    }
 }
 
 @media (min-width: 769px) {
@@ -297,6 +362,33 @@
 
         .reason .passionDecoration > p {
             font-size: 2.8rem;
+        }
+    }
+
+    .principles .overlayContent {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: nowrap;
+        align-items: center;
+        justify-content: center;
+
+        .principleCards {
+            justify-content: space-between;
+
+            .principleCard {
+                padding: 1.4rem;
+                width: 14rem;
+                height: 18rem;
+
+                .icon {
+                    font-size: 4.6rem;
+                }
+
+                h3 {
+                    width: 80%;
+                    font-size: 1.4rem;
+                }
+            }
         }
     }
 }
