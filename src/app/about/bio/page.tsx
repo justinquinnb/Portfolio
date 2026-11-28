@@ -103,7 +103,7 @@ export default function Bio() {
         <main>
           <section className={styles.intro}>
             <div className={styles.introDecor}>
-              <div className={styles.introDecorText}>
+              <div className={styles.leftPane}>
                 <h2>Who <b>I Am</b></h2>
                 <Image src={meImage} className={styles.vertImg} alt={"A stylized photo of Justin"}/>
                 <p className={"display-text"}>{aboutText}</p>
@@ -121,18 +121,37 @@ export default function Bio() {
           </section>
           <section className={styles.whys}>
             <h2>My <b>Whys</b></h2>
-            <div className={styles.reason}>
-              <h3>People</h3>
-              <Image src={softwareTeam} alt={"Justin and six of his DevDogs teammates smiling for a group photo"}/>
-              <p>{whyPeopleText}</p>
-            </div>
-            <div className={styles.reason}>
-              <h3>Passion</h3>
-              <div className={styles.passionDecoration}>
-                <p><i>Learn<br />Try<br />Share</i></p>
-                <ScrollingText text={"Learn, Try, Share."} containerClassName={styles.scrollingTextContainer} textClassName={styles.scrollingText}/>
+            <div className={styles.reasons}>
+              <div className={styles.reason}>
+                <div className={styles.leftPane}>
+                  <Image src={softwareTeam}
+                         alt={"Justin and six of his DevDogs teammates smiling for a group photo"}/>
+                </div>
+                <div className={styles.rightPane}>
+                  <h3>People</h3>
+                  <Image src={softwareTeam}
+                         alt={"Justin and six of his DevDogs teammates smiling for a group photo"}/>
+                  <p>{whyPeopleText}</p>
+                </div>
               </div>
-              <p>{whyPassionText}</p>
+              <div className={styles.reason}>
+                <div className={`${styles.passionDecoration} ${styles.leftPane}`}>
+                  <p><i>Learn<br/>Try<br/>Share</i></p>
+                  <ScrollingText text={"Learn, Try, Share."}
+                                 containerClassName={styles.scrollingTextContainer}
+                                 textClassName={styles.scrollingText}/>
+                </div>
+                <div className={styles.rightPane}>
+                  <h3>Passion</h3>
+                  <div className={styles.passionDecoration}>
+                    <p><i>Learn<br/>Try<br/>Share</i></p>
+                    <ScrollingText text={"Learn, Try, Share."}
+                                   containerClassName={styles.scrollingTextContainer}
+                                   textClassName={styles.scrollingText}/>
+                  </div>
+                  <p>{whyPassionText}</p>
+                </div>
+              </div>
             </div>
           </section>
         </main>
