@@ -9,7 +9,7 @@ export type ScrollTimeBound = {
 };
 
 export default function ScrollingText(
-    {text, lowerTimeBound = {sec: 60, px: 251}, upperTimeBound = {sec: 150, px: 481}, containerClassName = "", textClassName = ""}:
+    {text, lowerTimeBound = {sec: 30, px: 251}, upperTimeBound = {sec: 75, px: 481}, containerClassName = "", textClassName = ""}:
     {
       text: string;
       lowerTimeBound?: ScrollTimeBound;
