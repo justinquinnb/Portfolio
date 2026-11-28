@@ -4,7 +4,7 @@ import heroImage from "@public/images/heroes/bio.png";
 import React from "react";
 import styles from "@/app/about/bio/biopage.module.css";
 import Image from "next/image";
-import meImage from "@public/images/me.png";
+import meImage from "@public/images/casual_headshot.png";
 import {ListCarouselItem} from "@/components/carousel/ListCarousel";
 import softwareDisplay from "@public/images/features/software.png";
 import graphicsDisplay from "@public/images/features/graphics.png";

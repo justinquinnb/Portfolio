@@ -5,7 +5,7 @@ import React from "react";
 import darkIcon from "@public/branding/jq-icon-dark.svg";
 import heroImage from "@public/images/heroes/devdogs-meeting.png";
 import styles from "./homepage.module.css";
-import meImage from "@public/images/me.png";
+import meImage from "@public/images/casual_headshot.png";
 import softwareDisplay from "@public/images/features/software.png";
 import graphicsDisplay from "@public/images/features/graphics.png";
 import photographyDisplay from "@public/images/features/photography.png";
