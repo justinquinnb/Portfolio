@@ -137,8 +137,8 @@ export default function Bio() {
           </section>
           <section className={styles.whys}>
             <h2>My <b>Whys</b></h2>
-            <div className={styles.reasons}>
-              <div className={styles.reason}>
+            <ul className={styles.reasons}>
+              <li className={styles.reason}>
                 <div className={styles.leftPane}>
                   <Image src={softwareTeam}
                          alt={"Justin and six of his DevDogs teammates smiling for a group photo"}/>
@@ -149,8 +149,8 @@ export default function Bio() {
                          alt={"Justin and six of his DevDogs teammates smiling for a group photo"}/>
                   <p>{whyPeopleText}</p>
                 </div>
-              </div>
-              <div className={styles.reason}>
+              </li>
+              <li className={styles.reason}>
                 <div className={`${styles.passionDecoration} ${styles.leftPane}`}>
                   <p><i>Learn<br/>Try<br/>Share</i></p>
                   <ScrollingText text={"Learn, Try, Share."}
@@ -167,23 +167,23 @@ export default function Bio() {
                   </div>
                   <p>{whyPassionText}</p>
                 </div>
-              </div>
-            </div>
+              </li>
+            </ul>
           </section>
           <section className={styles.principles}>
             <Image src={devDogsMeeting} alt={"Justin and team leading a DevDogs club meeting in a full auditorium\""}/>
             <div className={styles.overlayContent}>
               <h2>My <b>Principles</b></h2>
-              <div className={styles.principleCards}>
+              <ul className={styles.principleCards}>
                 {
                   principlesInfo.map((info, index) => (
-                      <div className={styles.principleCard} key={index}>
+                      <li className={styles.principleCard} key={index}>
                         <span className={`material-symbols-sharp ${styles.icon}`}>{info.icon}</span>
                         <h3>{info.title}</h3>
-                      </div>
+                      </li>
                   ))
                 }
-              </div>
+              </ul>
             </div>
           </section>
         </main>

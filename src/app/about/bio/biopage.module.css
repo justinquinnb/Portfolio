@@ -105,6 +105,7 @@
         justify-content: center;
         align-items: center;
         gap: 1rem;
+        list-style: none;
 
         .reason {
             width: 100%;
@@ -190,6 +191,7 @@
             align-items: center;
             gap: 1rem;
             margin-top: 1rem;
+            list-style: none;
 
             .principleCard {
                 display: flex;
@@ -206,6 +208,7 @@
                     color: var(--text-on-full-bleed-color);
                     font-size: 3.6rem;
                     font-weight: 600;
+                    user-select: none;
                 }
 
                 h3 {
