@@ -1,0 +1,63 @@
+.intro {
+    padding: var(--section-padding);
+
+    p {
+        margin-top: .6rem;
+    }
+}
+
+.contactForm {
+    padding: 0 var(--section-horizontal-spacing) var(--section-vertical-spacing) var(--section-horizontal-spacing);
+    width: 100%;
+
+    form {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 0.8rem;
+
+        width: 100%;
+        background-color: var(--container-color);
+
+        padding: 0.6rem;
+
+        .nameGroup {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+        }
+
+        .inputGroup {
+            display: flex;
+            flex-direction: column;
+            gap: 0.4rem;
+            width: 100%;
+
+            input {
+                display: block;
+            }
+
+            label {
+                display: block;
+                font-weight: 500;
+                color: var(--primary-text-color);
+            }
+        }
+
+        .buttonGroup {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 1rem;
+
+            width: 80%;
+
+            button {
+                width: max-content;
+            }
+        }
+    }
+}

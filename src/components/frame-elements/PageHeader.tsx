@@ -34,9 +34,7 @@ export default function PageHeader(
             </div>
           </div>
         </div>
-        <div className={styles.subtitle}>
-          <p className={`display-text`}>{subtitle}</p>
-        </div>
+        {subtitle ? <p className={`${styles.subtitle} display-text`}>{subtitle}</p> : ""}
       </header>
   );
 }

@@ -15,6 +15,7 @@
   /* Spacing */
   --section-vertical-spacing: 1rem;
   --section-horizontal-spacing: 2rem;
+  --section-padding: var(--section-vertical-spacing) var(--section-horizontal-spacing);
 
   /* Color palette */
   --q-black: #1E1E1E;
@@ -36,7 +37,7 @@
   --full-bleed-background-color: var(--q-dark-gray);
   --primary-background-color: var(--q-mid-white);
   --section-background-color: var(--q-light-gray);
-  --container-on-section-color: var(--q-mid-white);
+  --container-color: var(--q-white);
   --text-on-full-bleed-color: var(--q-mid-white);
   --secondary-text-on-full-bleed-color: var(--q-light-gray);
   --emphasis-color: var(--q-orange);
@@ -134,6 +135,34 @@ button {
 
   min-height: var(--min-touch-target-size);
   min-width: var(--min-touch-target-size);
+  transition: background-color var(--default-transition);
+
+  &:hover {
+    background-color: var(--emphasis-hover-color);
+  }
+
+  &.secondary-button {
+    background-color: var(--q-gray);
+    color: var(--q-white);
+
+    &:hover {
+      background-color: var(--q-dark-gray);
+    }
+  }
+}
+
+input, textarea {
+  background-color: var(--q-light-gray);
+  border: none;
+  padding: .4rem;
+  font-family: inherit;
+  font-size: 1.2rem;
+  min-height: var(--min-touch-target-size);
+  min-width: var(--min-touch-target-size);
+}
+
+fieldset {
+  border: none;
 }
 
 a.link-button {
