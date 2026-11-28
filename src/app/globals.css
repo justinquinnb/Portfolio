@@ -18,14 +18,24 @@
   --section-padding: var(--section-vertical-spacing) var(--section-horizontal-spacing);
 
   /* Color palette */
-  --q-black: #1E1E1E;
-  --q-dark-gray: #302525;
-  --q-gray: #8B6E6E;
-  --q-light-gray: #F1DAD4;
-  --q-mid-white: #FFE4DD;
-  --q-white: #FFF3F0;
-  --q-orange: #F1432F;
-  --q-light-orange: #FF4F38;
+  --black-4: #121212;
+  --black-3: #1E1E1E;
+  --black-2: #302525;
+  --black-1: #403131;
+
+  --gray-3: #6E5757;
+  --gray-2: #8B6E6E;
+  --gray-1: #BA9393;
+
+  --white-3: #F1DAD4;
+  --white-2: #FFE4DD;
+  --white-1: #FFF3F0;
+  --white-0: #FFFFFF;
+
+  --orange-3: #DE3421;
+  --orange-2: #F1432F;
+  --orange-1: #FF5F4A;
+
   --box-shadow: 0 4px 4px rgba(var(--shadow-color), 0.25);
 
   /* Transition */
@@ -33,27 +43,86 @@
   --carousel-transition-speed: 600ms;
 
   /* Theme */
-  --page-background-color: var(--q-mid-white);
-  --full-bleed-background-color: var(--q-dark-gray);
-  --primary-background-color: var(--q-mid-white);
-  --section-background-color: var(--q-light-gray);
-  --container-color: var(--q-white);
-  --text-on-full-bleed-color: var(--q-mid-white);
-  --secondary-text-on-full-bleed-color: var(--q-light-gray);
-  --emphasis-color: var(--q-orange);
-  --emphasis-hover-color: var(--q-light-orange);
-  --action-color: var(--q-orange);
-  --text-on-action-color: var(--q-mid-white);
-  --primary-text-color: var(--q-black);
-  --large-text-color: var(--q-dark-gray);
-  --brand-text-color: var(--q-dark-gray);
-  --shadow-color: var(--q-black);
-  --light-link-hover-color: var(--q-white);
-  --dark-link-hover-color: var(--q-gray);
-  --accent-text-color: var(--q-gray);
+  color-scheme: light;
+
+  --dark-4: var(--black-4);
+  --dark-3: var(--black-3);
+  --dark-2: var(--black-2);
+  --dark-1: var(--black-1);
+
+  --mid-3: var(--gray-3);
+  --mid-2: var(--gray-2);
+  --mid-1: var(--gray-1);
+
+  --light-3: var(--white-3);
+  --light-2: var(--white-2);
+  --light-1: var(--white-1);
+  --light-0: var(--white-0);
+
+  --accent-3: var(--orange-3);
+  --accent-2: var(--orange-2);
+  --accent-1: var(--orange-1);
+  --page-background-color: var(--light-2);
+  --container-on-page-color: var(--light-1);
+  --section-background-color: var(--light-3);
+  --container-on-section-color: var(--light-2);
+  --full-bleed-background-color: var(--black-2);
+
+  --navbar-background-color: var(--light-2);
+  --footer-background-color: var(--light-3);
+
+  --emphasis-color: var(--accent-2);
+  --emphasis-hover-color: var(--accent-1);
+
+  --text-on-emphasis-color: var(--light-2);
+
+  --text-on-light-color: var(--dark-3);
+  --text-on-light-hover-color: var(--mid-3);
+  --text-on-dark-color: var(--light-3);
+  --text-on-dark-hover-color: var(--light-0);
+  --large-text-on-light-color: var(--dark-2);
+  --large-text-on-dark-color: var(--light-2);
+
+  --text-on-static-light-color: var(--black-3);
+  --text-on-static-light-hover-color: var(--black-1);
+  --text-on-static-dark-color: var(--white-2);
+  --text-on-static-dark-hover-color: var(--white-0);
+
+  --subtle-text-color: var(--mid-2);
+  --subtle-text-hover-color: var(--mid-1);
+
+  --dimmed-brightness: 1;
 
   --default-box-shadow: 0 4px 4px rgba(0, 0, 0, 0.5);
   --default-top-box-shadow: 0 0 12px rgba(0, 0, 0, 0.25);
+  --shadow-color: var(--dark-3);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+
+    --dark-4: var(--white-0);
+    --dark-3: var(--white-1);
+    --dark-2: var(--white-2);
+    --dark-1: var(--white-3);
+
+    --mid-3: var(--gray-1);
+    --mid-2: var(--gray-2);
+    --mid-1: var(--gray-3);
+
+    --light-3: var(--black-1);
+    --light-2: var(--black-2);
+    --light-1: var(--black-3);
+    --light-0: var(--black-4);
+
+    --page-background-color: var(--black-3);
+    --full-bleed-background-color: var(--black-4);
+    --navbar-background-color: var(--black-3);
+    --footer-background-color: var(--black-4);
+
+    --dimmed-brightness: 0.80;
+  }
 }
 
 * {
@@ -92,44 +161,44 @@ h1, h2, h3, h4, h5, h6, p {
 
 h1 {
   font-size: 4rem;
-  color: var(--text-on-full-bleed-color);
+  color: var(--text-on-static-dark-color);
 }
 
 h2 {
   font-size: 2.3rem;
   font-weight: 800;
-  color: var(--large-text-color);
+  color: var(--large-text-on-light-color);
 }
 
 h3 {
   font-size: 2rem;
   font-weight: 800;
-  color: var(--large-text-color)
+  color: var(--large-text-on-light-color)
 }
 
 h4 {
   font-size: 1.5rem;
   font-weight: 500;
-  color: var(--large-text-color)
+  color: var(--large-text-on-light-color)
 }
 
 h5 {
   font-size: 1.3rem;
   font-weight: 600;
-  color: var(--primary-text-color)
+  color: var(--text-on-light-color)
 }
 
 h6 {
   font-size: 1rem;
   font-weight: 800;
-  color: var(--primary-text-color)
+  color: var(--text-on-light-color)
 }
 
 button {
   font-size: 1rem;
   font-weight: 600;
-  color: var(--text-on-action-color);
-  background-color: var(--action-color);
+  color: var(--text-on-emphasis-color);
+  background-color: var(--emphasis-color);
   border: none;
   padding: 0.4rem 0.4rem 0.4rem 0.4rem;
 
@@ -179,22 +248,22 @@ a.link-button {
 
   font-size: 1.2rem;
   font-weight: 600;
-  color: var(--text-on-action-color);
-  background-color: var(--action-color);
+  color: var(--text-on-emphasis-color);
+  background-color: var(--emphasis-color);
   border: none;
 
   transition: background-color var(--default-transition);
 
   &:hover {
     background-color: var(--emphasis-hover-color);
-    color: var(--text-on-action-color);
+    color: var(--text-on-emphasis-color);
   }
 }
 
 p {
   font-size: 1.1rem;
   font-weight: 400;
-  color: var(--primary-text-color);
+  color: var(--text-on-light-color);
 }
 
 a {
@@ -203,7 +272,7 @@ a {
   transition: color var(--default-transition);
 
   &:hover {
-    color: var(--dark-link-hover-color);
+    color: var(--text-on-light-hover-color);
   }
 
   &.emphasis&:hover {
@@ -222,7 +291,7 @@ h4.unselected {
 
 .display-text {
   font-size: 1.2rem;
-  color: var(--large-text-color)
+  color: var(--large-text-on-light-color)
 }
 
 b {
@@ -237,10 +306,8 @@ button.invisible {
   cursor: pointer
 }
 
-@media (prefers-color-scheme: light) {
-  html {
-    color-scheme: light;
-  }
+img.dimmable {
+  filter: brightness(var(--dimmed-brightness));
 }
 
 @media (min-width: 321px) {
@@ -252,7 +319,7 @@ button.invisible {
 @media (min-width: 769px) {
   h1 {
     font-size: 8rem;
-    color: var(--text-on-full-bleed-color);
+    color: var(--text-on-static-dark-color);
   }
 
   h2 {
@@ -263,25 +330,25 @@ button.invisible {
   h3 {
     font-size: 2rem;
     font-weight: 800;
-    color: var(--large-text-color)
+    color: var(--large-text-on-light-color)
   }
 
   h4 {
     font-size: 1.5rem;
     font-weight: 500;
-    color: var(--large-text-color)
+    color: var(--large-text-on-light-color)
   }
 
   h5 {
     font-size: 1.3rem;
     font-weight: 600;
-    color: var(--primary-text-color)
+    color: var(--text-on-light-color)
   }
 
   h6 {
     font-size: 1rem;
     font-weight: 800;
-    color: var(--primary-text-color)
+    color: var(--text-on-light-color)
   }
 
   .feature-text {

@@ -70,6 +70,7 @@
     & > p {
         margin: 0 var(--section-horizontal-spacing);
         text-align: center;
+        color: var(--subtle-text-color);
     }
 }
 
@@ -86,7 +87,7 @@
         gap: 0.5rem;
 
         h3 {
-            color: var(--text-on-full-bleed-color);
+            color: var(--text-on-static-dark-color);
         }
 
         p {
@@ -97,7 +98,7 @@
             text-align: center;
 
             &:hover {
-                color: var(--light-link-hover-color);
+                color: var(--text-on-static-dark-hover-color);
             }
         }
     }
@@ -141,7 +142,7 @@
 
                 & > p {
                     text-align: center;
-                    background-image: linear-gradient(180deg, var(--q-black) 0%, var(--q-orange), var(--q-gray) 100%);
+                    background-image: linear-gradient(180deg, var(--dark-3) 0%, var(--accent-2), var(--mid-2) 100%);
                     background-clip: text;
                     color: transparent;
                     font-size: 2.2rem;
@@ -172,7 +173,7 @@
 }
 
 .principles {
-    background-color: var(--q-black);
+    background-color: var(--full-bleed-background-color);
     position: relative;
     padding: var(--section-vertical-spacing) var(--section-horizontal-spacing);
 
@@ -192,7 +193,7 @@
 
         h2 {
             text-align: center;
-            color: var(--text-on-full-bleed-color);
+            color: var(--text-on-static-dark-color);
         }
 
         .principleCards {
@@ -214,17 +215,17 @@
                 width: 8rem;
                 padding: 1rem;
 
-                background-color: rgb(from var(--q-black) r g b / 90%);
+                background-color: rgb(from var(--black-3) r g b / 90%);
 
                 .principleIcon {
-                    color: var(--text-on-full-bleed-color);
+                    color: var(--text-on-static-dark-color);
                     font-size: 3.6rem;
                     font-weight: 600;
                     user-select: none;
                 }
 
                 h3 {
-                    color: var(--text-on-full-bleed-color);
+                    color: var(--text-on-static-dark-color);
                     font-size: 1.2rem;
                     font-weight: 500;
                     text-align: center;
@@ -252,11 +253,11 @@
 
         .socialIcon {
             font-size: 1.6rem;
-            color: var(--primary-text-color);
+            color: var(--text-on-light-color);
             transition: color var(--default-transition);
 
             &:hover {
-                color: var(--dark-link-hover-color);
+                color: var(--text-on-light-hover-color);
             }
         }
     }

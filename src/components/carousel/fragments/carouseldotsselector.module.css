@@ -10,7 +10,7 @@
 }
 
 .selectorDot {
-    color: var(--text-on-full-bleed-color);
+    color: var(--text-on-static-dark-color);
     opacity: 0.8;
     width: 0.5rem;
     height: 0.5rem;
@@ -49,7 +49,7 @@
     .selectorDot {
         &:hover {
             opacity: 1;
-            color: var(--light-link-hover-color);
+            color: var(--text-on-static-dark-hover-color);
         }
     }
 }

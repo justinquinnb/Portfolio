@@ -22,7 +22,7 @@
 }
 
 .repeatedText {
-    color: var(--text-on-full-bleed-color);
+    color: var(--text-on-static-dark-color);
     font-weight: 200;
     line-height: 1.1;
     opacity: 10%;
@@ -64,13 +64,13 @@
 
     white-space: pre-wrap;
     padding: 0 0.5rem 0 0.5rem;
-    margin-top: calc(6rem - 0.35cap);
+    margin-top: calc(6rem - 0.33cap);
     overflow-y: hidden; /* So shadow doesn't overflow */
 
     h1 {
         justify-self: start;
-        margin: 0 0 -.35cap;
-        filter: drop-shadow(0 4px 4px var(--q-black));
+        margin: 0 0 -.33cap;
+        filter: drop-shadow(0 4px 4px var(--black-3));
     }
 
     .extras {
@@ -148,7 +148,7 @@ p.subtitle {
     }
 
     .headerContent {
-        margin-top: calc(5rem - 0.35cap);
+        margin-top: calc(5rem - 0.33cap);
         max-width: var(--max-content-width);
         justify-self: center;
 

@@ -42,7 +42,7 @@ export default function CarouselFrame(
                   key={`previous-${transitionOrigin}`}
                   src={items[transitionOrigin].backgroundImg.src}
                   alt={items[transitionOrigin].backgroundImg.alt}
-                  className={`${styles.displayImage} ${imageFilterClassName} ${
+                  className={`dimmable ${styles.displayImage} ${imageFilterClassName} ${
                       transitionDirection === "forward" ? styles.slideOutForward : styles.slideOutBackward
                   }`}
               />
@@ -51,7 +51,7 @@ export default function CarouselFrame(
               key={`current-${currentIndex}`}
               src={items[currentIndex].backgroundImg.src}
               alt={items[currentIndex].backgroundImg.alt}
-              className={`${styles.displayImage} ${imageFilterClassName} ${
+              className={`dimmable ${styles.displayImage} ${imageFilterClassName} ${
                   items[currentIndex]
                       ? transitionDirection === "forward"
                           ? styles.slideInForward

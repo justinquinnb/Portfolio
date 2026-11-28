@@ -77,10 +77,10 @@
         .itemLink {
             text-align: center;
             font-size: 1.2rem;
-            color: var(--text-on-full-bleed-color);
+            color: var(--text-on-static-dark-color);
 
             &:hover {
-                color: var(--light-link-hover-color);
+                color: var(--text-on-static-dark-hover-color);
             }
         }
 
@@ -120,6 +120,10 @@
 
     a {
         text-decoration-style: wavy;
+
+        &:hover {
+            color: var(--emphasis-hover-color);
+        }
     }
 }
 
@@ -228,11 +232,11 @@
 
             .itemLink {
                 font-size: 1.2rem;
-                color: var(--text-on-full-bleed-color);
+                color: var(--text-on-static-dark-color);
                 text-align: start;
 
                 &:hover {
-                    color: var(--light-link-hover-color);
+                    color: var(--text-on-static-dark-hover-color);
                 }
             }
         }

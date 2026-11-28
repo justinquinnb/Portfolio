@@ -8,6 +8,7 @@ import {usePathname} from "next/navigation";
 import {NavbarGroup, NavbarPage} from "@/types/nav-page";
 import styles from "./navbar.module.css";
 import React, {useEffect} from "react";
+import ThemeAwareLogo from "@/components/ThemeAwareLogo";
 
 /**
  * Standard, viewport-wide navbar for use on large screens.
@@ -33,8 +34,7 @@ export default function Navbar({ className}: { className?: string }) {
         <div className={styles.centerIsland}>
           <div className={styles.wordmark}>
             <Link href={"/"}>
-              <Image src={"/branding/jq-icon-light.svg"} alt={"Justin Quinn logo"} width={40}
-                     height={40}/>
+              <ThemeAwareLogo height={40} width={40}/>
             </Link>
             <Link className={styles.word} href={"/"}>Justin Quinn</Link>
           </div>

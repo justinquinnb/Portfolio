@@ -2,6 +2,7 @@ import Link from "next/link";
 import styles from './footer.module.css';
 import Image from "next/image";
 import React from "react";
+import ThemeAwareLogo from "@/components/ThemeAwareLogo";
 
 export default function Footer() {
   return (
@@ -31,8 +32,7 @@ export default function Footer() {
             <p>Copyright &copy; {new Date().getFullYear()} Justin Quinn</p>
           </div>
           <div className={`${styles.branding}`}>
-            <Image src={"/branding/jq-icon-light.svg"} alt={"Justin Quinn logo"} width={75}
-                   height={75}/>
+            <ThemeAwareLogo height={75} width={75}/>
             <p className={`${styles.slogan}`}>Creating with <br /><b>Purpose</b>.</p>
           </div>
         </div>
