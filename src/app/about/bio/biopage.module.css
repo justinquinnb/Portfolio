@@ -172,7 +172,7 @@
 }
 
 .principles {
-    background-color: var(--black-3);
+    background-color: var(--full-bleed-background-color);
     position: relative;
     padding: var(--section-vertical-spacing) var(--section-horizontal-spacing);
 
