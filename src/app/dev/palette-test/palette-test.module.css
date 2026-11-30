@@ -1,0 +1,11 @@
+.groups {
+    section {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    hr {
+        margin: 1rem 0;
+    }
+}

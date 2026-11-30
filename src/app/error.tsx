@@ -32,7 +32,7 @@ export default function Error({error, reset,}: {
                 href="/contact" title="Contact Form">here</Link>.<br /><br />Otherwise, you may try again or return home below.</p>
             <div className={styles.actions}>
               <button className={styles.button} onClick={() => reset()}>Try Again</button>
-              <Link className={`link-button ${styles.homeButton}`} href="/">Return Home</Link>
+              <Link className={`button-link ${styles.homeButton}`} href="/">Return Home</Link>
             </div>
           </div>
         </div>

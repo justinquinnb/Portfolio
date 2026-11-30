@@ -1,21 +1,4 @@
 :root {
-  /* Min breakpoint sizes */
-  --xs: 0px;
-  --sm: 321px;
-  --md: 481px;
-  --lg: 769px;
-  --xl: 1025px;
-  --xxl: 1201px;
-
-  /* Accessibility Constraints */
-  --max-content-width: 64rem;
-  --max-reading-width: 50ch;
-  --min-touch-target-size: 44px;
-
-  /* Spacing */
-  --section-vertical-spacing: 1rem;
-  --section-horizontal-spacing: 2rem;
-
   /* Color palette */
   --black-4: #121212;
   --black-3: #1E1E1E;
@@ -35,15 +18,7 @@
   --orange-2: #F1432F;
   --orange-1: #FF5F4A;
 
-  --box-shadow: 0 4px 4px rgba(var(--shadow-color), 0.25);
-
-  /* Transition */
-  --default-transition: 0.2s ease-in-out;
-  --carousel-transition-speed: 600ms;
-
-  /* Theme */
-  color-scheme: light;
-
+  /* Assignments */
   --dark-4: var(--black-4);
   --dark-3: var(--black-3);
   --dark-2: var(--black-2);
@@ -61,6 +36,10 @@
   --accent-3: var(--orange-3);
   --accent-2: var(--orange-2);
   --accent-1: var(--orange-1);
+
+  /* Color Theme */
+  color-scheme: light;
+
   --page-background-color: var(--light-2);
   --container-on-page-color: var(--light-1);
   --section-background-color: var(--light-3);
@@ -73,52 +52,74 @@
   --emphasis-color: var(--accent-2);
   --emphasis-hover-color: var(--accent-1);
 
-  --text-on-emphasis-color: var(--light-2);
+  --text-color: var(--dark-3);
+  --text-hover-color: var(--mid-3);
+  --text-on-emphasis-color: var(--light-3);
+  --large-text-color: var(--dark-2);
 
-  --text-on-light-color: var(--dark-3);
-  --text-on-light-hover-color: var(--mid-3);
-  --text-on-dark-color: var(--light-3);
-  --text-on-dark-hover-color: var(--light-0);
-  --large-text-on-light-color: var(--dark-2);
-  --large-text-on-dark-color: var(--light-2);
-
-  --text-on-static-light-color: var(--black-3);
-  --text-on-static-light-hover-color: var(--black-1);
-  --text-on-static-dark-color: var(--white-2);
-  --text-on-static-dark-hover-color: var(--white-0);
+  --text-on-static-light-color: var(--dark-3);
+  --text-on-static-light-hover-color: var(--dark-1);
+  --text-on-static-dark-color: var(--light-2);
+  --text-on-static-dark-hover-color: var(--light-0);
 
   --subtle-text-color: var(--mid-2);
   --subtle-text-hover-color: var(--mid-1);
 
-  --dimmed-brightness: 1;
+  /* Min breakpoint sizes */
+  --xs: 0px;
+  --sm: 321px;
+  --md: 481px;
+  --lg: 769px;
+  --xl: 1025px;
+  --xxl: 1201px;
 
+  /* Accessibility Constraints */
+  --max-content-width: 64rem;
+  --max-reading-width: 50ch;
+  --min-touch-target-size: 44px;
+
+  /* Spacing */
+  --section-vertical-spacing: 1rem;
+  --section-horizontal-spacing: 2rem;
+
+  /* Transition */
+  --default-transition: 0.2s ease-in-out;
+  --carousel-transition-speed: 600ms;
+
+  /* Style */
+  --body-font-size: 1.1rem;
   --default-box-shadow: 0 4px 4px rgba(0, 0, 0, 0.5);
   --default-top-box-shadow: 0 0 12px rgba(0, 0, 0, 0.25);
-  --shadow-color: var(--dark-3);
+
+  --dimmed-brightness: 1;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
     color-scheme: dark;
 
-    --dark-4: var(--white-0);
-    --dark-3: var(--white-1);
-    --dark-2: var(--white-2);
-    --dark-1: var(--white-3);
+    --page-background-color: var(--dark-3);
+    --container-on-page-color: var(--dark-2);
+    --section-background-color: var(--dark-2);
+    --container-on-section-color: var(--dark-3);
+    --container-on-full-bleed-color: var(--dark-3);
+    --full-bleed-background-color: var(--dark-4);
 
-    --mid-3: var(--gray-1);
-    --mid-2: var(--gray-2);
-    --mid-1: var(--gray-3);
+    --navbar-background-color: var(--dark-3);
+    --footer-background-color: var(--dark-4);
 
-    --light-3: var(--black-1);
-    --light-2: var(--black-2);
-    --light-1: var(--black-3);
-    --light-0: var(--black-4);
+    --text-color: var(--light-1);
+    --text-hover-color: var(--mid-1);
+    --text-on-emphasis-color: var(--dark-3);
+    --large-text-color: var(--light-2);
 
-    --page-background-color: var(--black-3);
-    --full-bleed-background-color: var(--black-4);
-    --navbar-background-color: var(--black-3);
-    --footer-background-color: var(--black-4);
+    --text-on-static-light-color: var(--dark-3);
+    --text-on-static-light-hover-color: var(--dark-1);
+    --text-on-static-dark-color: var(--light-2);
+    --text-on-static-dark-hover-color: var(--light-0);
+
+    --subtle-text-color: var(--mid-2);
+    --subtle-text-hover-color: var(--mid-1);
 
     --dimmed-brightness: 0.80;
   }
@@ -154,6 +155,7 @@ body {
   margin: 0;
 }
 
+/* Headings */
 h1, h2, h3, h4, h5, h6, p {
   margin: 0;
 }
@@ -166,75 +168,98 @@ h1 {
 h2 {
   font-size: 2.3rem;
   font-weight: 800;
-  color: var(--large-text-on-light-color);
+  color: var(--large-text-color);
 }
 
 h3 {
   font-size: 2rem;
   font-weight: 800;
-  color: var(--large-text-on-light-color)
+  color: var(--large-text-color);
 }
 
 h4 {
   font-size: 1.5rem;
   font-weight: 500;
-  color: var(--large-text-on-light-color)
+  color: var(--text-color);
 }
 
 h5 {
   font-size: 1.3rem;
   font-weight: 600;
-  color: var(--text-on-light-color)
+  color: var(--text-color);
 }
 
 h6 {
-  font-size: 1rem;
+  font-size: var(--body-font-size);
   font-weight: 800;
-  color: var(--text-on-light-color)
+  color: var(--text-color);
 }
 
-button {
-  font-size: 1rem;
-  font-weight: 600;
-  color: var(--text-on-emphasis-color);
+/* Regular text */
+p {
+  font-size: var(--body-font-size);
+  font-weight: 400;
+  color: var(--text-color);
+}
+
+.subtle-text {
+  color: var(--subtle-text-color);
+}
+
+.feature-text {
+  font-size: calc(2.18 * var(--body-font-size));
+  font-weight: 1000;
+}
+
+.display-text {
+  font-size: calc(1.08 * var(--body-font-size));
+  color: var(--text-color);
+}
+
+b {
+  color: var(--emphasis-color);
+  font-weight: inherit;
+}
+
+/* Interactive */
+a.button-link, button {
+  min-width: var(--min-touch-target-size);
+  min-height: var(--min-touch-target-size);
+
   background-color: var(--emphasis-color);
-  border: none;
-  padding: 0.4rem 0.4rem 0.4rem 0.4rem;
+  color: var(--text-on-emphasis-color);
 
-  min-height: var(--min-touch-target-size);
-  min-width: var(--min-touch-target-size);
-}
+  font-size: var(--body-font-size);
+  font-weight: 600;
 
-a.link-button {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-
-  text-decoration: none;
-  width: fit-content;
-  min-width: var(--min-touch-target-size);
-  min-height: var(--min-touch-target-size);
   padding: 0.4rem 0.6rem 0.4rem 0.6rem;
-
-  font-size: 1.2rem;
-  font-weight: 600;
-  color: var(--text-on-emphasis-color);
-  background-color: var(--emphasis-color);
-  border: none;
 
   transition: background-color var(--default-transition);
 
   &:hover {
     background-color: var(--emphasis-hover-color);
-    color: var(--text-on-emphasis-color);
   }
 }
 
-p {
-  font-size: 1.1rem;
-  font-weight: 400;
-  color: var(--text-on-light-color);
+button {
+  border: none;
+
+  &.secondary-button, &[type="reset"] {
+    background-color: var(--subtle-text-color);
+    color: var(--text-on-emphasis-color);
+
+    &:hover {
+      background-color: var(--subtle-text-hover-color);
+    }
+  }
+
+  &.invisible {
+    background-color: transparent;
+    border: none;
+    padding: 0;
+    margin: 0;
+    cursor: pointer;
+  }
 }
 
 a {
@@ -243,40 +268,92 @@ a {
   transition: color var(--default-transition);
 
   &:hover {
-    color: var(--text-on-light-hover-color);
+    color: var(--text-hover-color);
   }
 
-  &.emphasis&:hover {
-    color: var(--emphasis-hover-color)
+  &.button-link {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-decoration: none;
+    width: fit-content;
+
+    cursor: default;
+
+    &:hover {
+      color: var(--text-on-emphasis-color);
+    }
   }
 }
 
-h4.unselected {
-  font-weight: 300;
+form {
+  padding: var(--section-vertical-spacing) var(--section-horizontal-spacing);
+  background-color: var(--container-on-page-color);
+
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+
+  label {
+    display: flex;
+    flex-direction: column;
+    gap: .2rem;
+
+    min-width: var(--min-touch-target-size);
+    min-height: var(--min-touch-target-size);
+
+    font-size: var(--body-font-size);
+  }
+
+  input, textarea {
+    font-size: var(--body-font-size);
+    background-color: var(--container-on-section-color);
+    border: none;
+    padding: 0.4rem 0.6rem 0.4rem 0.6rem;
+    color: var(--text-color);
+    outline: 2px solid transparent;
+    outline-offset: -2px;
+
+    transition:
+        color var(--default-transition)
+        outline-color var(--default-transition)
+        opacity var(--default-transition);
+
+    &::placeholder {
+      color: var(--subtle-text-color);
+    }
+
+    &:focus {
+      outline-color: var(--subtle-text-color);
+    }
+
+    &:required:user-invalid {
+      outline-color: var(--emphasis-color);
+    }
+  }
 }
 
-.feature-text {
-  font-size: 2.4rem;
-  font-weight: 1000;
+/* Surfaces */
+.surface-1, .surface-2, .surface-on-full-bleed {
+  padding: var(--section-vertical-spacing) var(--section-horizontal-spacing);
 }
 
-.display-text {
-  font-size: 1.2rem;
-  color: var(--large-text-on-light-color)
+.surface-1 {
+  background-color: var(--container-on-page-color);
 }
 
-b {
-  color: var(--emphasis-color);
+.surface-2 {
+  background-color: var(--container-on-section-color);
 }
 
-button.invisible {
-  background-color: transparent;
-  border: none;
-  padding: 0;
-  margin: 0;
-  cursor: pointer
+.surface-on-full-bleed {
+  background-color: var(--container-on-full-bleed-color);
+  opacity: 90%;
 }
 
+/* Other */
 img.dimmable {
   filter: brightness(var(--dimmed-brightness));
 }
@@ -290,36 +367,11 @@ img.dimmable {
 @media (min-width: 769px) {
   h1 {
     font-size: 8rem;
-    color: var(--text-on-static-dark-color);
   }
 
   h2 {
     font-size: 3rem;
     font-weight: 800;
-  }
-
-  h3 {
-    font-size: 2rem;
-    font-weight: 800;
-    color: var(--large-text-on-light-color)
-  }
-
-  h4 {
-    font-size: 1.5rem;
-    font-weight: 500;
-    color: var(--large-text-on-light-color)
-  }
-
-  h5 {
-    font-size: 1.3rem;
-    font-weight: 600;
-    color: var(--text-on-light-color)
-  }
-
-  h6 {
-    font-size: 1rem;
-    font-weight: 800;
-    color: var(--text-on-light-color)
   }
 
   .feature-text {

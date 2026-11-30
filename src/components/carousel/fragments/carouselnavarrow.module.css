@@ -1,7 +1,11 @@
-.navArrowButton {
+button.navArrowButton {
     background-color: transparent;
     height: 100%;
     padding: 0;
+
+    &:hover {
+        background-color: transparent;
+    }
 
     .navArrowIcon {
         font-size: var(--min-touch-target-size);

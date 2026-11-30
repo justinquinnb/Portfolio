@@ -181,7 +181,7 @@ export default function Bio() {
               <ul className={styles.principleCards}>
                 {
                   principlesInfo.map((info, index) => (
-                      <li className={styles.principleCard} key={index}>
+                      <li className={`${styles.principleCard} surface-on-full-bleed`} key={index}>
                         <span className={`material-symbols-sharp ${styles.principleIcon}`}>{info.icon}</span>
                         <h3>{info.title}</h3>
                       </li>
@@ -191,7 +191,7 @@ export default function Bio() {
             </div>
           </section>
           <section className={styles.socials}>
-            <h2>Let's <span style={{fontWeight: "400"}}><b>Stay Connected</b>.</span></h2>
+            <h2>Let's <b>Stay Connected</b>.</h2>
             <Socials className={styles.socialIcons} iconClassName={styles.socialIcon}/>
           </section>
         </main>

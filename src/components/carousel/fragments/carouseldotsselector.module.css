@@ -30,6 +30,10 @@
     button {
         min-height: min-content;
         min-width: min-content;
+
+        &:hover {
+            background-color: transparent;
+        }
     }
 
     &.isHorizontal {

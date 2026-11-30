@@ -115,7 +115,7 @@
     .navItemIcon {
         font-size: 3rem;
         font-weight: 600;
-        color: var(--large-text-on-light-color);
+        color: var(--large-text-color);
     }
 }
 

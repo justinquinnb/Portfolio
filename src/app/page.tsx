@@ -172,7 +172,7 @@ export default function Home() {
                 <h2>I seek <b>impact</b>...</h2>
                 <Image src={meImage} className={styles.vertImg} alt={"A stylized photo of Justin"}/>
                 <p className={"display-text"}>{displayText}</p>
-                <Link className={"link-button"} href={"/about/bio"}>More About Me</Link>
+                <Link className={"button-link"} href={"/about/bio"}>More About Me</Link>
               </div>
             </div>
             <p className={"display-text"}>{displayText}</p>

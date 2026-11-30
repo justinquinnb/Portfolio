@@ -9,7 +9,7 @@
     min-height: 50px;
     padding: 0.2rem 0.6rem;
 
-    --tli-color: var(--text-on-light-color);
+    --tli-color: var(--text-color);
     background-color: var(--navbar-background-color);
     box-shadow: var(--default-box-shadow);
 
@@ -62,7 +62,7 @@
         }
 
         a:hover {
-            color: var(--text-on-light-hover-color);
+            color: var(--text-hover-color);
         }
 
         .selected,
@@ -76,11 +76,11 @@
         position: relative;
 
         &:hover {
-            color: var(--large-text-on-light-color);
+            color: var(--large-text-color);
             text-decoration: underline 2px;
 
             .childSelected {
-                color: var(--large-text-on-light-color);
+                color: var(--large-text-color);
             }
 
             .pageGroupChildren {
@@ -167,7 +167,7 @@
             display: inline;
             text-decoration: none;
 
-            color: var(--large-text-on-light-color);
+            color: var(--large-text-color);
             font-weight: 700;
             font-size: 1.3rem;
             white-space: nowrap;
@@ -189,7 +189,7 @@
         display: flex;
         justify-content: end;
         gap: 0.3rem;
-        color: var(--large-text-on-light-color);
+        color: var(--large-text-color);
     }
 }
 

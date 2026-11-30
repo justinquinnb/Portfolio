@@ -213,9 +213,6 @@
                 justify-content: center;
                 gap: 1rem;
                 width: 8rem;
-                padding: 1rem;
-
-                background-color: rgb(from var(--black-3) r g b / 90%);
 
                 .principleIcon {
                     color: var(--text-on-static-dark-color);
@@ -253,11 +250,11 @@
 
         .socialIcon {
             font-size: 1.6rem;
-            color: var(--text-on-light-color);
+            color: var(--text-color);
             transition: color var(--default-transition);
 
             &:hover {
-                color: var(--text-on-light-hover-color);
+                color: var(--text-hover-color);
             }
         }
     }
