@@ -44,6 +44,7 @@
   --container-on-page-color: var(--light-1);
   --section-background-color: var(--light-3);
   --container-on-section-color: var(--light-2);
+  --container-on-full-bleed-color: var(--dark-3);
   --full-bleed-background-color: var(--black-2);
 
   --navbar-background-color: var(--light-2);
@@ -64,6 +65,9 @@
 
   --subtle-text-color: var(--mid-2);
   --subtle-text-hover-color: var(--mid-1);
+
+  --outline-color: var(--mid-1);
+  --outline-hover-color: var(--light-3);
 
   /* Min breakpoint sizes */
   --xs: 0px;
@@ -118,10 +122,16 @@
     --text-on-static-dark-color: var(--light-2);
     --text-on-static-dark-hover-color: var(--light-0);
 
-    --subtle-text-color: var(--mid-2);
-    --subtle-text-hover-color: var(--mid-1);
+    --subtle-text-color: var(--mid-1);
+    --subtle-text-hover-color: var(--light-3);
+
+    --outline-color: var(--mid-3);
+    --outline-hover-color: var(--dark-1);
 
     --dimmed-brightness: 0.80;
+
+    --default-box-shadow: 0 4px 4px rgba(0, 0, 0, 0.8);
+    --default-top-box-shadow: 0 0 12px rgba(0, 0, 0, 0.4);
   }
 }
 
@@ -262,10 +272,22 @@ button {
   }
 }
 
+.subtle-text a {
+  &:hover {
+    color: var(--subtle-text-hover-color);
+  }
+}
+
 a {
   color: inherit;
   text-decoration: underline;
   transition: color var(--default-transition);
+
+  &.subtle-text {
+    &:hover {
+      color: var(--subtle-text-hover-color);
+    }
+  }
 
   &:hover {
     color: var(--text-hover-color);
@@ -321,12 +343,16 @@ form {
         outline-color var(--default-transition)
         opacity var(--default-transition);
 
+    &:hover {
+      outline-color: var(--outline-hover-color);
+    }
+
     &::placeholder {
       color: var(--subtle-text-color);
     }
 
     &:focus {
-      outline-color: var(--subtle-text-color);
+      outline-color: var(--outline-color);
     }
 
     &:required:user-invalid {
