@@ -132,7 +132,7 @@ export default function Bio() {
               <p className={"display-text"}>{aboutText}</p>
               <p className={"signature"} style={{fontSize: "2.4rem"}}>Justin Quinn</p>
             </div>
-            <p><i>Looking to hire? View my resume <Link href={"/about/resume"}>here</Link>.</i></p>
+            <p className={"subtle-text"}><i>Looking to hire? View my resume <Link href={"/about/resume"}>here</Link>.</i></p>
           </section>
           <section className={styles.disciplines}>
             <ColToListCarousel items={completeItems} staticContent={(
