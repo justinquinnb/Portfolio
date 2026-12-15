@@ -4,13 +4,13 @@ import heroImage from "@public/images/heroes/bio.png";
 import React from "react";
 import styles from "@/app/about/bio/biopage.module.css";
 import Image from "next/image";
-import meImage from "@public/images/casual_headshot.png";
+import meImage from "@public/images/features/casual_headshot.png";
 import {ListCarouselItem} from "@/components/carousel/ListCarousel";
 import softwareDisplay from "@public/images/features/software.png";
 import graphicsDisplay from "@public/images/features/graphics.png";
 import photographyDisplay from "@public/images/features/photography.png";
 import musicDisplay from "@public/images/features/music.png";
-import softwareTeam from "@public/images/features/softwareTeam.png";
+import softwareTeam from "@public/images/features/dd_team.png";
 import Link from "next/link";
 import ColToListCarousel from "@/components/carousel/ColToListCarousel";
 import ScrollingText from "@/components/ScrollingText";
@@ -124,13 +124,13 @@ export default function Bio() {
                 <h2>Who <b>I Am</b></h2>
                 <Image src={meImage} className={styles.vertImg} alt={"A stylized photo of Justin"}/>
                 <p className={"display-text"}>{aboutText}</p>
-                <p className={"signature"} style={{fontSize: "2.4rem"}}>Justin Quinn</p>
+                <p className={"signature"}>Justin Quinn</p>
               </div>
               <Image src={meImage} alt={"A stylized photo of Justin"} className={styles.horizImg}/>
             </div>
             <div className={styles.vertContent}>
               <p className={"display-text"}>{aboutText}</p>
-              <p className={"signature"} style={{fontSize: "2.4rem"}}>Justin Quinn</p>
+              <p className={"signature"}>Justin Quinn</p>
             </div>
             <p><i>Looking to hire? View my resume <Link href={"/about/resume"}>here</Link>.</i></p>
           </section>

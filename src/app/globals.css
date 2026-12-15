@@ -69,6 +69,7 @@ body {
 
 .signature {
   font-family: var(--font-dynalight);
+  font-size: 2.4rem;
 }
 
 main {
