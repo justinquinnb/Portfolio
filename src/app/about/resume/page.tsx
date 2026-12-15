@@ -4,10 +4,9 @@ import heroImage from "@public/images/heroes/leader.png";
 import React from "react";
 import styles from "@/app/about/resume/resumepage.module.css";
 import Image from "next/image";
-import meCoding from "@public/images/features/me_coding.png";
+import mePresenting from "@public/images/features/me_presenting.jpg";
 import meSpeaking from "@public/images/features/me_speaking.png";
 import professionalHeadshot from "@public/images/features/professional_headshot.jpg";
-import ddTeam from "@public/images/features/dd_team.png";
 import Link from "next/link";
 import {FontAwesomeIcon} from "@fortawesome/react-fontawesome";
 import {faGithub, faLinkedin} from "@fortawesome/free-brands-svg-icons";
@@ -28,13 +27,13 @@ export default function Resume() {
           <section className={styles.intro}>
             <div className={styles.introContent}>
               <div className={styles.introDecor}>
-                <Image className={styles.shape1} src={meSpeaking}
-                       alt={"Justin and team leading a DevDogs club meeting in a full auditorium"}/>
+                <Image className={styles.shape1} src={professionalHeadshot}
+                       alt={"Justin's professional headshot"}/>
                 <div>
-                  <Image className={styles.shape2} src={meCoding}
-                         alt={"Justin at his desk coding"}/>
-                  <Image className={styles.shape3} src={ddTeam}
-                         alt={"Justin and six of his DevDogs teammates smiling for a group photo"}/>
+                  <Image className={styles.shape2} src={mePresenting}
+                         alt={"Justin and a peer presenting a sprint debrief in a full classroom"}/>
+                  <Image className={styles.shape3} src={meSpeaking}
+                         alt={"Justin and team leading a DevDogs club meeting in a full auditorium"}/>
                 </div>
               </div>
               <div className={styles.introText}>

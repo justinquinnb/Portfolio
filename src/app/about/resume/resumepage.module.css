@@ -29,11 +29,12 @@
                 object-fit: cover;
             }
 
-            .shape2 {
-                margin-right: -1rem;
+            .shape1 {
+                z-index: 3;
             }
 
-            .shape2, .shape3 {
+            .shape2 {
+                margin-right: -1rem;
                 background-color: var(--section-background-color);
             }
         }
