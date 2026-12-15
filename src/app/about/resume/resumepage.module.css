@@ -51,6 +51,35 @@
     }
 }
 
+.quickLinks {
+    background: var(--section-background-color);
+    padding: var(--section-vertical-spacing) 0;
+
+    h2 {
+        text-align: center;
+        margin-bottom: 0.5rem;
+    }
+
+    ul {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+
+        li {
+            list-style: none;
+
+            .quickLink {
+                display: flex;
+                flex-direction: row;
+                gap: 0.5ch;
+            }
+        }
+    }
+}
+
 @media (min-width: 481px) {
     .intro .introContent .introDecor {
         .defaultShape1 {

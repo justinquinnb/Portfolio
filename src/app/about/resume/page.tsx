@@ -50,7 +50,7 @@ export default function Resume() {
                 </p>
                 <p>
                   Beyond my employment, I founded and presided over <Link
-                    href={"https://devdogs.uga.edu/"}>UGA's largest student tech
+                    href={"https://devdogs.uga.edu/"} target="_blank">UGA's largest student tech
                   organization</Link> of 450 members, leading a team of 15 as we fostered the
                   school's top
                   talent through community-focused software development.
@@ -68,14 +68,12 @@ export default function Resume() {
           <section className={styles.quickLinks}>
             <h2>Quick <b>Links</b></h2>
             <ul>
-              <li><Link className={"link-button"} href={LI_LINK}><FontAwesomeIcon
+              <li><Link className={`link-button ${styles.quickLink}`} target="_blank" href={LI_LINK}><FontAwesomeIcon
                   icon={faLinkedin}/>LinkedIn</Link></li>
-
               {/*linked to resume instance in CMS*/}
-              <li><Link className={"link-button"} href={"/"}><span
+              <li><Link className={`link-button ${styles.quickLink}`} target="_blank" href={"https://tr.ee/HD8VMPzoIt"}><span
                   className={`material-symbols-sharp`}>download</span>Resume PDF</Link></li>
-
-              <li><Link className={"link-button"} href={GH_LINK}><FontAwesomeIcon icon={faGithub}/>GitHub</Link>
+              <li><Link className={`link-button ${styles.quickLink}`} target="_blank" href={GH_LINK}><FontAwesomeIcon icon={faGithub}/>GitHub</Link>
               </li>
             </ul>
           </section>
