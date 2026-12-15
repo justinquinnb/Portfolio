@@ -19,7 +19,7 @@ export default function PageHeader(
 
   return (
       <header className={styles.header}>
-        <div className={styles.primary}>
+        <div className={styles.primary} style={{marginBottom: subtitle ? 0 : "1rem"}}>
           <div className={styles.heroContainer}>
             <Image src={img} alt={imgAlt}/>
           </div>
@@ -34,9 +34,11 @@ export default function PageHeader(
             </div>
           </div>
         </div>
-        <div className={styles.subtitle}>
-          <p className={`display-text`}>{subtitle}</p>
-        </div>
+        {subtitle ?
+            <div className={styles.subtitle}>
+              <p className={`display-text`}>{subtitle}</p>
+            </div> : null
+        }
       </header>
   );
 }

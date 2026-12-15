@@ -3,11 +3,84 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    margin-top: var(--section-vertical-spacing);
 
     .introContent {
         display: flex;
+        flex-direction: column;
+
+        .introDecor {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            margin-bottom: var(--section-vertical-spacing);
+
+            .defaultShape1, .shape2, .shape3 {
+                width: 6.5rem;
+                height: 6.5rem;
+                border-radius: 50%;
+
+                object-fit: cover;
+            }
+
+            .shape2, .shape3 {
+                display: none;
+            }
+        }
+
+        .introText {
+            display: flex;
+            flex-direction: column;
+            justify-content: start;
+            align-items: center;
+
+            margin: 0 var(--section-horizontal-spacing);
+
+            gap: 1rem;
+            max-width: var(--max-reading-width);
+
+            h2, .introSignature {
+                text-align: center;
+            }
+
+            .lgShape1 {
+                display: none;
+            }
+        }
+    }
+}
+
+@media (min-width: 481px) {
+    .intro .introContent .introDecor {
+        .defaultShape1 {
+            width: 7rem;
+            height: 7rem;
+        }
+    }
+}
+
+@media (min-width: 769px) {
+    .intro .introContent {
+        .introDecor .defaultShape1 {
+            display: none;
+        }
+
+        .introText .lgShape1 {
+            display: inline;
+            width: 8rem;
+            height: 8rem;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+    }
+}
+
+@media (min-width: 1025px) {
+    .intro .introContent {
+        display: flex;
         flex-direction: row;
+        margin-top: var(--section-vertical-spacing);
 
         .introDecor {
             display: flex;
@@ -21,15 +94,13 @@
                 margin-top: -2rem;
             }
 
-            .shape1, .shape2, .shape3 {
+            .defaultShape1, .shape2, .shape3 {
+                display: inline;
                 width: 9rem;
                 height: 9rem;
-                border-radius: 50%;
-
-                object-fit: cover;
             }
 
-            .shape1 {
+            .defaultShape1 {
                 z-index: 3;
             }
 
@@ -46,6 +117,14 @@
 
             gap: 1rem;
             max-width: var(--max-reading-width);
+
+            h2, .introSignature {
+                text-align: start;
+            }
+
+            .lgShape1 {
+                display: none;
+            }
         }
     }
 }

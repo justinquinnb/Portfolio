@@ -27,7 +27,7 @@ export default function Resume() {
           <section className={styles.intro}>
             <div className={styles.introContent}>
               <div className={styles.introDecor}>
-                <Image className={styles.shape1} src={professionalHeadshot}
+                <Image className={styles.defaultShape1} src={professionalHeadshot}
                        alt={"Justin's professional headshot"}/>
                 <div>
                   <Image className={styles.shape2} src={mePresenting}
@@ -38,6 +38,8 @@ export default function Resume() {
               </div>
               <div className={styles.introText}>
                 <h2>Who <b>I Am</b></h2>
+                <Image className={styles.lgShape1} src={professionalHeadshot}
+                       alt={"Justin's professional headshot"}/>
                 <p>
                   I'm Justin: an upcoming product manager, lifelong developer, and passionate
                   leader who thrives at the intersection of technical challenge and strategy. Over
@@ -59,7 +61,7 @@ export default function Resume() {
                   at tech's edge, I'm uniquely qualified to orchestrate your next change-making
                   product. Let's build something awesome!
                 </p>
-                <p className={"signature"}>Justin Brand</p>
+                <p className={`signature ${styles.introSignature}`}>Justin Brand</p>
               </div>
             </div>
           </section>
