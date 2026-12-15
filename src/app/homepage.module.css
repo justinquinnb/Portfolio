@@ -8,6 +8,8 @@
 
     gap: 1rem;
 
+    margin-bottom: var(--section-vertical-spacing);
+
     .introDecor {
         display: flex;
         justify-content: center;
@@ -61,6 +63,8 @@
 }
 
 .disciplines {
+    margin-bottom: var(--section-vertical-spacing);
+
     .itemContent {
         flex-direction: column;
         justify-content: center;

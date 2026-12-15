@@ -7,6 +7,7 @@
     align-items: center;
 
     gap: 1rem;
+    margin-bottom: var(--section-vertical-spacing);
 
     .introDecor {
         display: flex;
@@ -74,6 +75,8 @@
 }
 
 .disciplines {
+    margin-bottom: var(--section-vertical-spacing);
+
     .disciplinesHeader {
         text-align: center;
     }
@@ -105,6 +108,7 @@
 
 .whys {
     padding: 0 var(--section-horizontal-spacing) var(--section-vertical-spacing) var(--section-horizontal-spacing);
+    margin-bottom: var(--section-vertical-spacing);
 
     h2 {
         text-align: center;
@@ -175,6 +179,7 @@
     background-color: var(--q-black);
     position: relative;
     padding: var(--section-vertical-spacing) var(--section-horizontal-spacing);
+    margin-bottom: var(--section-vertical-spacing);
 
     img {
         position: absolute;

@@ -4,9 +4,10 @@ import heroImage from "@public/images/heroes/leader.png";
 import React from "react";
 import styles from "@/app/about/resume/resumepage.module.css";
 import Image from "next/image";
-import mePresenting from "@public/images/features/me_presenting.jpg";
-import meSpeaking from "@public/images/features/me_speaking.png";
-import professionalHeadshot from "@public/images/features/professional_headshot.jpg";
+import mePresenting from "@public/images/features/me-presenting.jpg";
+import meSpeaking from "@public/images/features/me-speaking.png";
+import professionalHeadshot from "@public/images/features/professional-headshot.jpg";
+import ugaArch from "@public/images/heroes/uga-arch.png"
 import Link from "next/link";
 import {FontAwesomeIcon} from "@fortawesome/react-fontawesome";
 import {faGithub, faLinkedin} from "@fortawesome/free-brands-svg-icons";
